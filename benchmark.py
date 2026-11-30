@@ -1,5 +1,14 @@
+import time
 import random
-import tracemalloc  # For memory tracking
+import tracemalloc
+
+from algorithms import (
+    brute_force_max_cashback,
+    dp_max_cashback,
+    categories,
+    amounts,
+    cards
+)
 
 def generate_random_dataset(num_categories, num_cards):
     categories = [f"Category_{i}" for i in range(num_categories)]
