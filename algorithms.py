@@ -114,15 +114,15 @@ def print_results(title, cashback, assignment, time_taken):
     print("-"*40)
 
 # Run Algorithms
-start = time.time()
-bf_cashback, bf_assignment = brute_force_max_cashback(categories, amounts, cards)
-bf_time = time.time() - start
+if __name__ == "__main__":
+    start = time.time()
+    bf_cashback, bf_assignment = brute_force_max_cashback(categories, amounts, cards)
+    bf_time = time.time() - start
 
-start = time.time()
-dp_cashback, dp_assignment = dp_max_cashback(categories, amounts, cards)
-dp_time = time.time() - start
+    start = time.time()
+    dp_cashback, dp_assignment = dp_max_cashback(categories, amounts, cards)
+    dp_time = time.time() - start
 
-print_results("Brute-Force Result", bf_cashback, bf_assignment, bf_time)
-print_results("Dynamic Programming Result", dp_cashback, dp_assignment, dp_time)
-
+    print_results("Brute-Force Result", bf_cashback, bf_assignment, bf_time)
+    print_results("Dynamic Programming Result", dp_cashback, dp_assignment, dp_time)
 
